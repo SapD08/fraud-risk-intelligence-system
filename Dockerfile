@@ -20,5 +20,12 @@ EXPOSE 8000
 
 # 0.0.0.0, not 127.0.0.1 -- inside a container, binding to localhost would only
 # be reachable from within the container itself; 0.0.0.0 accepts connections
-# from outside, which is what the port mapping in `docker run -p` needs
-CMD ["uvicorn", "api.main:app", "--host", "0.0.0.0", "--port", "8000"]
+# from outside, which is what the port mapping in `docker run -p` needs.
+#
+# Needs a shell to expand ${PORT:-8000} -- Render (and most cloud platforms)
+# inject PORT at runtime and route traffic to whatever port the container
+# listens on; the :-8000 fallback keeps `docker run` working locally, where
+# PORT is never set. `exec` replaces the shell process with uvicorn itself
+# (rather than running uvicorn as the shell's child), so signals like SIGTERM
+# go directly to uvicorn for a clean shutdown instead of being swallowed by sh.
+CMD ["sh", "-c", "exec uvicorn api.main:app --host 0.0.0.0 --port ${PORT:-8000}"]
