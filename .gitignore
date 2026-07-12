@@ -7,3 +7,6 @@ __pycache__/
 
 # raw dataset is large (49MB) and publicly available -- see README for the source
 datasets/mobile_transaction.csv
+
+# personal interview-prep report, not meant for the public repo
+BFC_Fraud_Detection_Project_Report.pdf

@@ -25,7 +25,7 @@ toward flagging almost every transaction as fraud — a textbook reward-hacking 
 project reproduces that failure directly (optimizing against the matrix as given pushes the
 threshold to 0.01, precision collapses to 0.23) and then corrects it with a business-aware cost
 function that treats false positives as a cost rather than a reward, landing on threshold 0.04
-instead. Full details in the notebook and in `BFC_Fraud_Detection_Project_Report.pdf`.
+instead. Full details in `notebooks/main.ipynb`.
 
 ## Repo Structure
 
@@ -41,8 +41,7 @@ instead. Full details in the notebook and in `BFC_Fraud_Detection_Project_Report
 ├── Dockerfile
 ├── datasets/            # column_description.txt (raw CSV not tracked here -- see below)
 ├── problem_description.txt
-├── requirements.txt      # full environment for the notebooks
-└── BFC_Fraud_Detection_Project_Report.pdf
+└── requirements.txt      # full environment for the notebooks
 ```
 
 ## Dataset
