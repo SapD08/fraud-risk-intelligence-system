@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+.claude/
+.ipynb_checkpoints/
+
+# raw dataset is large (49MB) and publicly available -- see README for the source
+datasets/mobile_transaction.csv

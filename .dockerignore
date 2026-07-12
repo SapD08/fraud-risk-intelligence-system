@@ -1,0 +1,9 @@
+venv/
+notebooks/
+datasets/
+eda_results/
+.claude/
+*.pdf
+.git/
+__pycache__/
+*.pyc

@@ -1,0 +1,54 @@
+The Business Problem Statement
+------------------------------
+
+The Blocker Fraud Company (BFC) is a company that is known for detecting fraud in mobile devices financial transactions.
+The company provides a service, named "Blocker Fraud" that guarantees the blocking of fraudulent transactions.
+
+The company is a service based company and it earns revenue by the performance of the service provided, i.e., the user
+pays a fixed amount on the success in detecting fraud in the customer's transactions.
+
+BFC is currently expanding in Brazil and for acquiring customers rapidly , it has implemented a very aggressive strategy,
+stated as follows:
+
+ -> the company will receive 25% of the value of each transaction truly detected as fraud.
+ -> the company will receive 5% of the value of each transaction truly detected as fraud, but the transaction is actually legitimate.
+ -> the company will return 100% of the value of the customer, for each transaction detected as legitimate, however the transaction is actually fraud.
+
+ With this strategy, the company is assuming the risks of failing to detect fraud and is remunerated for assertive fraud detection.
+
+From the client's perspective, it stands as an excellent business strategy to hire BFC. Although the fee charged is very high on success,i.e., 25%, the company reduces its 
+cost with fraudulent transactions detected correctly and even the damage caused by an error in the anti-fraud service will be covered by BFC itself.
+
+For BFC, in addition to acquiring many customers with this risky strategy to guarantee the reimbursement in the event of the failure to detect customer frauds, it depends 
+solely on the precision and accuracy of the models built by the Data Scientists,i.e., the more accurate the "Blocker Fraud" model, the greater the company's revenue.
+However, if the model has low accuracy, the company can potentially incur a huge loss.
+
+
+General Notions
+---------------
+
+Fraud prevention is the implementation of a strategy to detect fraudulent banking actions/ transactions and prevent these actions from causing financial damages that in return 
+also damages the reputation of the client and the financial institution.
+
+There are always financial frauds and they can happen through any modes of payment, so the investment in security has been increasing.
+
+
+Note 
+----
+
+Why not predict everything as False Positives so that the company earns 5% of each transaction ?
+
+The provided profit matrix incentivzes classifying all the transactions as fraud because false positives are rewarded rather than penalized. In practice, a realistic business
+objective should include the cost of customer friction, lost transactions, and churn caused by false positives.Therefore I would evaluate both the provided profit function and a 
+modified business-aware profit function.
+
+
+Business Questions
+------------------
+
+1. What is the model's Precision and Accuracy?
+2. How reliable is the model in classifying transactions as legitimate or fraudulent?
+3. What is the expected billing/revenue if the company classifies 100% of transactions with the model ?
+4. What is the expected loss in case of model failure?
+5. What is the expected profit from using this model?
+
